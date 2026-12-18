@@ -35,7 +35,7 @@ In terms of order, documentation should be *written* last, but it is something y
    - What had surprising outputs?
 4. Include resources you reached out to for help:
    - For StackOverflow, Youtube tutorials, p5 reference, p5 sketches you looked at, MDN docs, blogs, websites: a link
-   - For code-generating prompting tools: In your documentation, you will include a file called "chatlog.md". This file will need to be created by you to export your chat logs by using the prompt at the end of building your project `Export this entire chat as "chatlog.md"`. This file can be uploaded to your project's file (in a Github repository or in a p5 sketch), or uploaded directly to your documentation. In your documentation, you will also include the model and version number. For example:
+   - For code-generating prompting tools: In your documentation, you will include a file called "chatlog.md". This file will need to be created by you to export your chat logs by using the prompt at the end of building your project (See [How To: Export Chatlog](https://github.com/samheckle/how-to/blob/main/export-chatlog.md) for an exact prompt on how to do this). This file can be uploaded to your project's file (in a Github repository or in a p5 sketch), or uploaded directly to your documentation. In your documentation, you will also include the model and version number. For example:
       - Model: Claude
       - Version: Sonnet 5
       - Chat URL: [claude.ai]() (this will be your chat link)
